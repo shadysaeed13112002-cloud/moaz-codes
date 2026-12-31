@@ -1,0 +1,37 @@
+{
+ "version": "c3f2a3ff0c89",
+ "fields": {
+  "index/title.txt": {
+   "h": "bfcf48307970",
+   "at": 0
+  },
+  "index/slug.txt": {
+   "h": "1bc04b5291c2",
+   "at": 0
+  },
+  "index/description.txt": {
+   "h": "dd390848226a",
+   "at": 0
+  },
+  "index/assets/og-image.jpg": {
+   "h": "62b9b0d80017",
+   "at": 0
+  },
+  "index/assets/favicon.png": {
+   "h": "7d262c3b0ac3",
+   "at": 0
+  },
+  "index/header.html": {
+   "h": "0790810afa67",
+   "at": 1798752030
+  },
+  "index/body.html": {
+   "h": "abf39a370320",
+   "at": 0
+  },
+  "index/footer.html": {
+   "h": "cec31465fde7",
+   "at": 0
+  }
+ }
+}
